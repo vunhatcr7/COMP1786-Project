@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "comp1786": {
+      ".write": "auth != null && auth.uid === 'REPLACE_WITH_ADMIN_UID'",
+      "privateEvents": {
+        ".read": "auth != null && auth.uid === 'REPLACE_WITH_ADMIN_UID'"
+      },
+      "catalogue": {
+        ".read": true
+      }
+    }
+  }
+}
