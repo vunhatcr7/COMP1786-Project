@@ -96,8 +96,7 @@ final class EventDatabase extends SQLiteOpenHelper {
     }
 
     void delete(Event event) {
-        getWritableDatabase().delete("events", "_id = ?",
-                new String[]{Long.toString(event.id)});
+        getWritableDatabase().delete("events", "_id = ?", new String[]{Long.toString(event.id)});
     }
 
     List<Session> sessions(long eventId) {

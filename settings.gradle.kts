@@ -14,4 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "COMP1786"
-include(":bmi", ":events", ":attendee")
+include(":bmi", ":events")
